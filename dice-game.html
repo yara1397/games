@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی شانس تاس</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی شانس تاس</h1>
+        <p>تاس تو و کامپیوتر را بنداز و ببین چه کسی شانس بیشتری دارد!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>بردهای تو</span>
+            <strong id="dice-wins">0</strong>
+          </div>
+          <div class="info-row">
+            <span>بردهای کامپیوتر</span>
+            <strong id="dice-losses">0</strong>
+          </div>
+          <div class="info-row">
+            <span>مساوی</span>
+            <strong id="dice-draws">0</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-controls">
+            <div style="text-align: center">
+              <p style="margin: 0; color: #9ca3af">تاس تو</p>
+              <strong id="dice-player" style="font-size: 2rem">-</strong>
+            </div>
+            <div style="text-align: center">
+              <p style="margin: 0; color: #9ca3af">تاس کامپیوتر</p>
+              <strong id="dice-computer" style="font-size: 2rem">-</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="dice-roll" class="btn primary">انداختن تاس</button>
+          <button id="dice-reset" class="btn ghost">ریست نتایج</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="dice-message">
+            روی «انداختن تاس» کلیک کن تا تاس تو و کامپیوتر با هم بیفتند؛ هر کس
+            عدد بزرگ‌تری بیاورد برنده‌ی آن دور است.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>این بازی یک شبیه‌ساز ساده‌ی شانس با تاس ۶ وجهی است 🎲</small>
+      </footer>
+    </div>
+
+    <script src="dice-game.js"></script>
+  </body>
+</html>
+

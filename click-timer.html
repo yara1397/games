@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی کلیک ۵ ثانیه‌ای</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی کلیک ۵ ثانیه‌ای</h1>
+        <p>در مدت ۵ ثانیه ببین چند بار می‌توانی کلیک کنی!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>زمان باقی‌مانده</span>
+            <strong id="timer-remaining">5</strong>
+          </div>
+          <div class="info-row">
+            <span>تعداد کلیک‌ها</span>
+            <strong id="click-count">0</strong>
+          </div>
+          <div class="info-row">
+            <span>بهترین رکورد</span>
+            <strong id="click-best">0</strong>
+          </div>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="click-timer-start" class="btn primary">
+            شروع تست ۵ ثانیه‌ای
+          </button>
+          <button id="click-timer-reset" class="btn ghost">ریست</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+
+        <section class="panel">
+          <div class="panel-controls">
+            <button id="click-area" class="btn primary" disabled>
+              روی من کلیک کن!
+            </button>
+          </div>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="click-timer-message">
+            روی «شروع تست ۵ ثانیه‌ای» کلیک کن و بعد در مدت ۵ ثانیه هر چه می‌توانی
+            روی دکمه کلیک کن.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>این بازی برای تمرین سرعت کلیک و استقامت انگشت توست 😉</small>
+      </footer>
+    </div>
+
+    <script src="click-timer.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی جمع سریع</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی جمع سریع</h1>
+        <p>سوال‌های جمع ساده را سریع جواب بده و رکورد بزن!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>پاسخ‌های درست</span>
+            <strong id="math-correct">0</strong>
+          </div>
+          <div class="info-row">
+            <span>پاسخ‌های غلط</span>
+            <strong id="math-wrong">0</strong>
+          </div>
+          <div class="info-row">
+            <span>بهترین رِکورد درست‌های پشت سر هم</span>
+            <strong id="math-best-streak">0</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p id="math-question" style="margin-top: 0; margin-bottom: 12px">
+            روی «سوال جدید» کلیک کن تا یک سوال جمع به تو نشان داده شود.
+          </p>
+          <div class="panel-controls" style="margin-bottom: 10px">
+            <input
+              id="math-answer"
+              type="number"
+              style="
+                padding: 8px 10px;
+                border-radius: 999px;
+                border: 1px solid rgba(148, 163, 184, 0.7);
+                background: rgba(15, 23, 42, 0.6);
+                color: #e5e7eb;
+                width: 120px;
+                text-align: center;
+                outline: none;
+              "
+            />
+            <button id="math-submit" class="btn primary">ثبت پاسخ</button>
+          </div>
+          <button id="math-new" class="btn ghost">سوال جدید</button>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="math-reset" class="btn ghost">ریست آمار</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="math-message">
+            سوال‌ها از نوع جمع دو عدد کوچک هستند تا تمرین خوبی برای سرعت عمل در
+            محاسبه باشند.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>این بازی برای تمرین محاسبه‌ی ذهنی و سرعت عمل است ➕</small>
+      </footer>
+    </div>
+
+    <script src="math-quick.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی حدس عدد</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی حدس عدد</h1>
+        <p>یک عدد مخفی را در کمترین تعداد حدس پیدا کن!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>بازه‌ی عدد</span>
+            <strong>۱ تا ۵۰</strong>
+          </div>
+          <div class="info-row">
+            <span>تعداد حدس‌ها</span>
+            <strong id="guess-count">0</strong>
+          </div>
+          <div class="info-row">
+            <span>بهترین رکورد</span>
+            <strong id="best-guess">-</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <label for="guess-input" style="display: block; margin-bottom: 8px">
+            یک عدد بین ۱ تا ۵۰ حدس بزن:
+          </label>
+          <div class="panel-controls" style="margin-bottom: 10px">
+            <input
+              id="guess-input"
+              type="number"
+              min="1"
+              max="50"
+              style="
+                padding: 8px 10px;
+                border-radius: 999px;
+                border: 1px solid rgba(148, 163, 184, 0.7);
+                background: rgba(15, 23, 42, 0.6);
+                color: #e5e7eb;
+                width: 120px;
+                text-align: center;
+                outline: none;
+              "
+            />
+            <button id="guess-btn" class="btn primary">ثبت حدس</button>
+          </div>
+          <button id="new-game-btn" class="btn ghost">شروع عدد جدید</button>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="guess-message">
+            یک عدد انتخاب شده است؛ ببین می‌توانی در چند حدس آن را پیدا کنی.
+          </p>
+        </section>
+
+        <section class="panel panel-controls">
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>سعی کن با حداقل تعداد حدس به جواب برسی 😉</small>
+      </footer>
+    </div>
+
+    <script src="guess.js"></script>
+  </body>
+</html>
+

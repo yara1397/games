@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی سرعت واکنش</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی سرعت واکنش</h1>
+        <p>ببین چقدر سریع می‌توانی واکنش نشان بدهی!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>آخرین واکنش</span>
+            <strong id="last-reaction">-</strong>
+          </div>
+          <div class="info-row">
+            <span>بهترین رکورد</span>
+            <strong id="best-reaction">-</strong>
+          </div>
+          <div class="info-row">
+            <span>تعداد تست‌ها</span>
+            <strong id="reaction-count">0</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p id="reaction-instruction" style="margin-top: 0; margin-bottom: 12px">
+            روی دکمه زیر کلیک کن، بعد منتظر شو سبز شود و بلافاصله کلیک کن.
+          </p>
+          <div class="panel-controls" style="margin-bottom: 10px">
+            <button id="reaction-btn" class="btn primary">
+              برای شروع تست کلیک کن
+            </button>
+          </div>
+          <button id="reaction-reset" class="btn ghost">
+            پاک کردن رکوردها
+          </button>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="reaction-message">
+            وقتی دکمه سبز شد، هر چه سریع‌تر کلیک کنی امتیازت بهتر است (زمان بر حسب
+            میلی‌ثانیه).
+          </p>
+        </section>
+
+        <section class="panel panel-controls">
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>این بازی برای تمرین تمرکز و سرعت واکنش توست ⚡️</small>
+      </footer>
+    </div>
+
+    <script src="reaction.js"></script>
+  </body>
+</html>
+

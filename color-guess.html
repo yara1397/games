@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی حدس رنگ</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی حدس رنگ</h1>
+        <p>ببین چقدر سریع می‌توانی رنگ درست را پیدا کنی!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>امتیاز</span>
+            <strong id="color-score">0</strong>
+          </div>
+          <div class="info-row">
+            <span>رکورد</span>
+            <strong id="color-best">0</strong>
+          </div>
+          <div class="info-row">
+            <span>تعداد دورها</span>
+            <strong id="color-rounds">0</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p id="color-instruction" style="margin-top: 0; margin-bottom: 12px">
+            یک رنگ مخفی انتخاب شده؛ روی دکمه با رنگ درست کلیک کن.
+          </p>
+          <div class="panel-controls" style="flex-wrap: wrap">
+            <button
+              class="btn"
+              id="color-red"
+              data-color="red"
+              style="background: #ef4444; color: #fee2e2"
+            >
+              قرمز
+            </button>
+            <button
+              class="btn"
+              id="color-green"
+              data-color="green"
+              style="background: #22c55e; color: #022c22"
+            >
+              سبز
+            </button>
+            <button
+              class="btn"
+              id="color-blue"
+              data-color="blue"
+              style="background: #3b82f6; color: #eff6ff"
+            >
+              آبی
+            </button>
+            <button
+              class="btn"
+              id="color-yellow"
+              data-color="yellow"
+              style="background: #eab308; color: #451a03"
+            >
+              زرد
+            </button>
+          </div>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="color-new-round" class="btn primary">
+            رنگ جدید
+          </button>
+          <button id="color-reset" class="btn ghost">ریست امتیاز</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="color-message">
+            روی «رنگ جدید» کلیک کن تا یک رنگ انتخاب شود، بعد حدس بزن کدام دکمه
+            رنگ درست را نشان می‌دهد.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>این بازی برای تمرین تمرکز و توجه به رنگ‌هاست 🎨</small>
+      </footer>
+    </div>
+
+    <script src="color-guess.js"></script>
+  </body>
+</html>
+

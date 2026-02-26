@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی سریع کلیک - شروع بازی</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی سریع کلیک</h1>
+        <p>روی خانه‌ی سبز تا می‌توانی سریع کلیک کن!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>امتیاز:</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="info-row">
+            <span>زمان باقی‌مانده:</span>
+            <strong id="time">30</strong>
+            <span>ثانیه</span>
+          </div>
+          <div class="info-row">
+            <span>بیشترین امتیاز:</span>
+            <strong id="best-score">0</strong>
+          </div>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="start-btn" class="btn primary">شروع بازی</button>
+          <button id="reset-btn" class="btn ghost">شروع دوباره</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه اصلی</a>
+        </section>
+
+        <section class="panel">
+          <div id="grid" class="grid" aria-label="صفحه بازی"></div>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="message">برای شروع، روی دکمه «شروع بازی» کلیک کن.</p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small
+          >ساخته شده با HTML, CSS, JavaScript ساده – مناسب برای شروع یادگیری
+          توسعه وب 🌱</small
+        >
+      </footer>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
+

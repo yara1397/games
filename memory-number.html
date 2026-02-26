@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی حافظه عددی</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی حافظه عددی</h1>
+        <p>یک رشته عدد کوتاه را به خاطر بسپار و دوباره وارد کن!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>طول فعلی توالی</span>
+            <strong id="mem-length">3</strong>
+          </div>
+          <div class="info-row">
+            <span>بیشترین طول حفظ‌شده</span>
+            <strong id="mem-best-length">3</strong>
+          </div>
+          <div class="info-row">
+            <span>تعداد تلاش‌ها</span>
+            <strong id="mem-attempts">0</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p id="mem-sequence" style="margin-top: 0; margin-bottom: 12px">
+            برای شروع روی «نمایش توالی» کلیک کن؛ چند رقم برای چند ثانیه نشان
+            داده می‌شود، سپس باید آن را وارد کنی.
+          </p>
+          <div class="panel-controls" style="margin-bottom: 10px">
+            <input
+              id="mem-input"
+              type="text"
+              style="
+                padding: 8px 10px;
+                border-radius: 999px;
+                border: 1px solid rgba(148, 163, 184, 0.7);
+                background: rgba(15, 23, 42, 0.6);
+                color: #e5e7eb;
+                width: 140px;
+                text-align: center;
+                outline: none;
+              "
+            />
+            <button id="mem-submit" class="btn primary">ثبت توالی</button>
+          </div>
+          <button id="mem-show" class="btn ghost">نمایش توالی</button>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="mem-reset" class="btn ghost">ریست بازی</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="mem-message">
+            اگر توالی را درست حدس بزنی، طول توالی یک رقم بیشتر می‌شود و حافظه‌ات
+            بیشتر به چالش کشیده می‌شود.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>این بازی برای تمرین حافظه کوتاه‌مدت و تمرکز است 🔢🧠</small>
+      </footer>
+    </div>
+
+    <script src="memory-number.js"></script>
+  </body>
+</html>
+

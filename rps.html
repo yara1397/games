@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>بازی سنگ کاغذ قیچی</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>بازی سنگ کاغذ قیچی</h1>
+        <p>یکی از حرکات را انتخاب کن و با کامپیوتر رقابت کن!</p>
+      </header>
+
+      <main class="main">
+        <section class="panel panel-info">
+          <div class="info-row">
+            <span>بردهای تو</span>
+            <strong id="rps-wins">0</strong>
+          </div>
+          <div class="info-row">
+            <span>بردهای کامپیوتر</span>
+            <strong id="rps-losses">0</strong>
+          </div>
+          <div class="info-row">
+            <span>تعداد مساوی</span>
+            <strong id="rps-draws">0</strong>
+          </div>
+        </section>
+
+        <section class="panel">
+          <p id="rps-instruction" style="margin-top: 0; margin-bottom: 12px">
+            یکی از گزینه‌های سنگ، کاغذ یا قیچی را انتخاب کن.
+          </p>
+          <div class="panel-controls" style="flex-wrap: wrap">
+            <button class="btn" data-rps="rock">سنگ 🪨</button>
+            <button class="btn" data-rps="paper">کاغذ 📄</button>
+            <button class="btn" data-rps="scissors">قیچی ✂️</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-controls">
+            <div style="text-align: center">
+              <p style="margin: 0; color: #9ca3af">انتخاب تو</p>
+              <strong id="rps-player" style="font-size: 1.4rem">-</strong>
+            </div>
+            <div style="text-align: center">
+              <p style="margin: 0; color: #9ca3af">انتخاب کامپیوتر</p>
+              <strong id="rps-computer" style="font-size: 1.4rem">-</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel panel-controls">
+          <button id="rps-reset" class="btn ghost">ریست نتایج</button>
+          <a class="btn ghost" href="index.html">بازگشت به صفحه‌ی اصلی</a>
+        </section>
+
+        <section class="panel panel-message">
+          <p id="rps-message">
+            سنگ، کاغذ، قیچی یک بازی شانسی و تاکتیکی ساده است: سنگ قیچی را می‌برد،
+            قیچی کاغذ را و کاغذ سنگ را.
+          </p>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <small>ببین می‌توانی بیشتر از کامپیوتر برنده شوی یا نه ✋</small>
+      </footer>
+    </div>
+
+    <script src="rps.js"></script>
+  </body>
+</html>
+
